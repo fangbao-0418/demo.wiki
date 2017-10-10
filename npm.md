@@ -65,10 +65,10 @@ npm config set registry=http://registry.npmjs.org
   }
 }
 ```
-
+```
 * version 完全匹配
 * > version 大于这个版本
-* >= version大于或等于这个版本
+* >=version 大于或等于这个版本
 * <version
 * <=version
 * ~version 非常接近这个版本
@@ -81,3 +81,4 @@ npm config set registry=http://registry.npmjs.org
 * range1 || range2 满足任意一个即可
 * git... Git地址
 * user/repo
+```
