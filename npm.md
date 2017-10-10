@@ -46,6 +46,7 @@ npm ERR! no_perms Private mode enable, only admin can publish this module:
 设为淘宝镜像的小伙伴把镜像 设置成原来的镜像
 ```
 npm config set registry=http://registry.npmjs.org
+```
 
 # 版本格式
 
@@ -80,4 +81,3 @@ npm config set registry=http://registry.npmjs.org
 * range1 || range2 满足任意一个即可
 * git... Git地址
 * user/repo
-```
