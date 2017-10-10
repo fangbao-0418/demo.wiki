@@ -67,7 +67,7 @@ npm config set registry=http://registry.npmjs.org
 ```
 ```
 * version 完全匹配
-* > version 大于这个版本
+* >version 大于这个版本
 * >=version 大于或等于这个版本
 * <version
 * <=version
