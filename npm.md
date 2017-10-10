@@ -48,6 +48,7 @@ npm ERR! no_perms Private mode enable, only admin can publish this module:
 npm config set registry=http://registry.npmjs.org
 
 # 版本格式
+
 ```
 { "dependencies" :
   { "foo" : "1.0.0 - 2.9999.9999"
@@ -63,6 +64,7 @@ npm config set registry=http://registry.npmjs.org
   }
 }
 ```
+
 * version 完全匹配
 * >version 大于这个版本
 * >=version大于或等于这个版本
